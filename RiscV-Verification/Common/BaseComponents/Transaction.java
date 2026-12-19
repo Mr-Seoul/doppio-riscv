@@ -1,4 +1,4 @@
-package Common;
+package Common.BaseComponents;
 
 
 public interface Transaction {

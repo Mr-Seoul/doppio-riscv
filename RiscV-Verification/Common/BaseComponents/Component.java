@@ -1,4 +1,4 @@
-package Common;
+package Common.BaseComponents;
 
 import java.util.Objects;
 import java.util.concurrent.atomic.AtomicBoolean;

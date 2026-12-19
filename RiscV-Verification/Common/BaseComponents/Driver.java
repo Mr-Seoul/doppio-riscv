@@ -1,4 +1,4 @@
-package Common;
+package Common.BaseComponents;
 
 import java.util.HashMap;
 import java.util.Map;
